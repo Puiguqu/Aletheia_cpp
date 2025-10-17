@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\puigu\Desktop\Projects\Aletheia_cpp\build\_deps\nlohmann_json-subbuild\CMakeFiles\230810b45f8d894449690bc8600248a4\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7B1B0939-14F4-326E-B149-869D028F7008}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

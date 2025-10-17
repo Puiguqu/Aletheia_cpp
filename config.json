@@ -1,0 +1,11 @@
+{
+  "log_level": "info",
+  "llm": {
+    "provider": "dummy",
+    "model": "deepseek-r1"
+  },
+  "retriever": {
+    "provider": "dummy"
+  },
+  "plugins": ["echo"]
+}
